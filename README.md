@@ -10,11 +10,11 @@ Crio projetos práticos em **C** e **Java** que envolvem estruturas de dados, po
 
 Sistema de controle de versão em **C**, inspirado no Git, desenvolvido em dupla com [Pedro Vitor](https://github.com/PedroVitor-oss). Identifica arquivos por hash **SHA-1**, usa área de preparação (index) e commits encadeados. Comandos: `init`, `add`, `register`, `status`, `log` e `revert`. Build com **CMake** e testes de linha de comando em **shell script**.
 
-### [Macchiato](https://github.com/nadolny4real/Macchiato.git)
+### [Macchiato - Experimental Java Bank](https://github.com/nadolny4real/Macchiato.git)
 
 Aplicação **Java** para simular transações bancárias, depósitos, empréstimos e etc... Feito com JavaFX, Maven e SQLite.
 
-### [ArcheType](https://github.com/nadolny4real/ArcheType-TCC)
+### [ArcheType - TCC em forma de Jogo Educativo](https://github.com/nadolny4real/ArcheType-TCC)
 
 Jogo educativo em **Unity (C#)**, desenvolvido em equipe como TCC do curso técnico em Programação de Jogos Digitais no IFPR. Minha parte no projeto: líder de projeto, programador e ilustrador.
 
