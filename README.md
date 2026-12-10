@@ -10,9 +10,9 @@ Crio projetos práticos em **C** e **Java** que envolvem estruturas de dados, po
 
 Sistema de controle de versão em **C**, inspirado no Git, desenvolvido em dupla com [Pedro Vitor](https://github.com/PedroVitor-oss). Identifica arquivos por hash **SHA-1**, usa área de preparação (index) e commits encadeados. Comandos: `init`, `add`, `register`, `status`, `log` e `revert`. Build com **CMake** e testes de linha de comando em **shell script**.
 
-### [Sistema de Gerenciamento de Atividades](https://github.com/nadolny4real/Sistema-de-gerenciamento-de-atividades)
+### [Macchiato](https://github.com/nadolny4real/Macchiato.git)
 
-Aplicação de terminal em **Java** para gerenciar tarefas (pendente, concluída ou cancelada), com filtro por status e busca sem diferenciar maiúsculas de minúsculas. Usei **orientação a objetos**, `enum`, `ArrayList` e separação de responsabilidades entre as classes. Próximo passo: persistência em banco de dados.
+Aplicação **Java** para simular transações bancárias, depósitos, empréstimos e etc... Feito com JavaFX, Maven e SQLite.
 
 ### [ArcheType](https://github.com/nadolny4real/ArcheType-TCC)
 
