@@ -35,7 +35,7 @@ Uso **Arch Linux com Hyprland/Sway** e **Neovim**, e mantenho minhas configuraç
 
 <p align="center">
   <img width="320" height="170" src="https://streak-stats.demolab.com/?user=nadolny4real&amp;hide_border=true&amp;card_width=320&amp;card_height=170&amp;background=00000000&amp;sideNums=f0f6fc&amp;currStreakNum=f0f6fc&amp;sideLabels=f0f6fc&amp;currStreakLabel=3fb950&amp;ring=3fb950&amp;fire=3fb950&amp;stroke=3d444d&amp;dates=9198a1" alt="Sequência de contribuições de nadolny4real no GitHub" />
-  <img width="320" height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=nadolny4real&amp;layout=compact&amp;card_width=320&amp;hide_border=true&amp;hide=c%23,shaderlab,hlsl&amp;exclude_repo=ArcheType-TCC&amp;bg_color=00000000&amp;title_color=f0f6fc&amp;text_color=f0f6fc" alt="Linguagens mais usadas nos repositórios de nadolny4real" />
+  <img width="320" height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=nadolny4real&layout=compact&langs_count=4&card_width=320&hide_border=true&hide=c%23,shaderlab,python,css,hlsl&exclude_repo=ArcheType-TCC&bg_color=00000000&title_color=f0f6fc&text_color=f0f6fc" alt="Linguagens mais usadas nos repositórios de nadolny4real" />
 </p>
 
 ## Contato
