@@ -12,7 +12,7 @@ Sistema de controle de versão em **C**, inspirado no Git, desenvolvido em dupla
 
 ### [Macchiato - Experimental Java Bank](https://github.com/nadolny4real/Macchiato.git)
 
-Aplicação **Java** para simular transações bancárias, depósitos, empréstimos e etc... Feito com JavaFX, Maven e SQLite.
+Aplicação **Java** para simular transações bancárias, depósitos, empréstimos e etc... Feito com Maven e SQLite.
 
 ### [ArcheType - TCC em forma de Jogo Educativo](https://github.com/nadolny4real/ArcheType-TCC)
 
