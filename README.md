@@ -22,7 +22,7 @@ Jogo educativo em **Unity (C#)**, desenvolvido em equipe como TCC do curso técn
 
 Uso **Arch Linux com Hyprland/Sway** e **Neovim**, e mantenho minhas configurações versionadas no Git.
 
-- [**ArchWorkflow_Dotfiles**](https://nadolny4real.github.io/ArchWorkflow_Dotfiles/) — script que instala e configura meu ambiente desktop **linux**.
+- [**DOTCTL**](https://nadolny4real.github.io/dotctl/) — script que instala e configura meu ambiente desktop **linux**.
 - [**Neovim-IDE**](https://github.com/nadolny4real/Neovim-IDE) — **Neovim** configurado como IDE para C/C++ e outras linguagens.
 
 ## Tecnologias
