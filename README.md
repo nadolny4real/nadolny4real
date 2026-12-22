@@ -24,7 +24,7 @@ Uso **Arch Linux com Hyprland/Sway** e **Neovim** ou **terminal puro**, e manten
 
 - [**DOTCTL**](https://nadolny4real.github.io/dotctl/) — script que instala e configura meu ambiente desktop **linux**.
 - [**Terminus**](https://github.com/nadolny4real/Terminus----terminal-focused-session-for-arch) — **Arch** configurado como uma sessão terminal only.
-- [**Neovim-IDE**](https://github.com/nadolny4real/Neovim-IDE) — **Neovim** configurado como IDE para C/C++ e outras linguagens.
+- [**Neovim-IDE**](https://github.com/nadolny4real/Neovim-IDE) — **Neovim** configurado como IDE para C/C++ e Java, com plugins para ferramentas como Cmake, Maven, SQL servers e etc...
 
 
 ## Tecnologias
